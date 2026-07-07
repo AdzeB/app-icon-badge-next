@@ -1,6 +1,6 @@
 {
   "name": "app-icon-badge-next",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Production-ready app icon badging for Expo and React Native: overlay environment and version badges on iOS and Android app icons via an Expo config plugin, library API, or CLI.",
   "keywords": [
     "expo",
