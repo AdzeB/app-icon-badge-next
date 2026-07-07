@@ -4,7 +4,7 @@ Thanks for your interest in contributing! This document explains how to get set 
 
 ## Prerequisites
 
-- Node.js >= 18.17 (see `.nvmrc` for the recommended version)
+- Node.js >= 22.13 for development — required by pnpm 11 (see `.nvmrc`; the published package itself supports Node >= 18.17)
 - [pnpm](https://pnpm.io) (the version pinned in `package.json` via `packageManager`)
 
 ## Getting started
