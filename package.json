@@ -77,6 +77,6 @@
     "@expo/config-plugins": "^57.0.2",
     "@types/node": "^22.7.8",
     "tsup": "^8.3.0",
-    "typescript": "^5.6.3"
+    "typescript": "^6.0.3"
   }
 }
